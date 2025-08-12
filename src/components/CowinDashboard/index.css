@@ -1,0 +1,41 @@
+/* Write your CSS here */
+.bg {
+  width: 80vw;
+  margin: auto;
+  background-color: #161625;
+  font-family: Roboto;
+  padding-bottom: 20px;
+}
+.logo-name {
+  display: flex;
+  align-items: center;
+  padding-top: 25px;
+}
+.logo {
+  height: 40px;
+  width: 40px;
+  margin-right: 20px;
+}
+.bg-all {
+  width: 80%;
+  margin: auto;
+}
+.heading {
+  color: #2cc6c6;
+}
+.sub-heading {
+  color: #cbd5e1;
+  font-size: 25px;
+}
+.chart {
+  background-color: #1c1c2b;
+  margin-bottom: 20px;
+  padding: 20px;
+  display: grid;
+  justify-content: center;
+}
+.vc {
+  color: #94a3b8;
+  font-size: 25px;
+  font-weight: bold;
+}
